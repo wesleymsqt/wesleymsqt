@@ -1,51 +1,75 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,100:7C3AED&height=120&section=header"/>
+<!-- ───────────────────────────── wesleymsqt · retro edition ───────────────────────────── -->
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=A78BFA&size=30&center=true&vCenter=true&width=1000&lines=Hello,+I'm+Wesley+Mesquita;Computer+Engineer+@UFC;M.Sc.+Student+in+Data+Science;Full-Stack+Developer)](https://git.io/typing-svg)
+<a href="https://wesleymsqt.github.io/my-page/">
+  <img width="100%" src="./assets/header.svg" alt="Wesley Mesquita: code, pixels and a little nostalgia. A beige retro computer types: hello, I'm Wesley Mesquita; computer engineer @UFC; M.Sc. student in Data Science; full-stack developer."/>
+</a>
 
----
+<br/>
 
-### About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-about-dark.svg">
+  <img width="480" src="./assets/section-about-light.svg" alt="01 · About Me">
+</picture>
 
 Computer Engineer from UFC, now pursuing a master's in Electrical and Computer Engineering with research in **Data Science**. I build full-stack web platforms (Next.js, Laravel, REST APIs, Docker) and tools powered by **local LLMs**.
 
-- 🔭 Building **SARA**: tools that automate systematic literature reviews with local LLMs (Ollama) and local OCR
-- 📄 Published in the *Brazilian Journal of Computers in Education* (RBIE, 2026)
+```console
+> whoami --now
+  ▸ building SARA: tools that automate systematic literature reviews
+    with local LLMs (Ollama) and local OCR
+  ▸ published in the Brazilian Journal of Computers in Education (RBIE, 2026)
+```
 
----
+<br/>
 
-### Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg">
+  <img width="480" src="./assets/section-stack-light.svg" alt="02 · Tech Stack">
+</picture>
 
-#### **Front-End**
-![JavaScript](https://img.shields.io/badge/-JavaScript-1a1a1a?style=for-the-badge&logo=javascript&logoColor=A78BFA)&nbsp;
-![TypeScript](https://img.shields.io/badge/-TypeScript-1a1a1a?style=for-the-badge&logo=typescript&logoColor=A78BFA)&nbsp;
-![React](https://img.shields.io/badge/-React-1a1a1a?style=for-the-badge&logo=react&logoColor=A78BFA)&nbsp;
-![Next.js](https://img.shields.io/badge/-Next.js-1a1a1a?style=for-the-badge&logo=nextdotjs&logoColor=A78BFA)&nbsp;
-![React Native](https://img.shields.io/badge/-React_Native-1a1a1a?style=for-the-badge&logo=react&logoColor=A78BFA)&nbsp;
-![HTML5](https://img.shields.io/badge/-HTML5-1a1a1a?style=for-the-badge&logo=html5&logoColor=A78BFA)&nbsp;
-![Three.js](https://img.shields.io/badge/-Three.js-1a1a1a?style=for-the-badge&logo=threedotjs&logoColor=A78BFA)&nbsp;
+`FRONT-END`<br/>
+![JavaScript](https://img.shields.io/badge/-JavaScript-EFE4CF?style=for-the-badge&logo=javascript&logoColor=1C1522)&nbsp;
+![TypeScript](https://img.shields.io/badge/-TypeScript-EFE4CF?style=for-the-badge&logo=typescript&logoColor=1C1522)&nbsp;
+![React](https://img.shields.io/badge/-React-EFE4CF?style=for-the-badge&logo=react&logoColor=1C1522)&nbsp;
+![Next.js](https://img.shields.io/badge/-Next.js-EFE4CF?style=for-the-badge&logo=nextdotjs&logoColor=1C1522)&nbsp;
+![React Native](https://img.shields.io/badge/-React_Native-EFE4CF?style=for-the-badge&logo=react&logoColor=1C1522)&nbsp;
+![HTML5](https://img.shields.io/badge/-HTML5-EFE4CF?style=for-the-badge&logo=html5&logoColor=1C1522)&nbsp;
+![Three.js](https://img.shields.io/badge/-Three.js-EFE4CF?style=for-the-badge&logo=threedotjs&logoColor=1C1522)&nbsp;
 
-#### **Back-End**
-![Node.js](https://img.shields.io/badge/-Node.js-1a1a1a?style=for-the-badge&logo=node.js&logoColor=A78BFA)&nbsp;
-![Laravel](https://img.shields.io/badge/-Laravel-1a1a1a?style=for-the-badge&logo=laravel&logoColor=A78BFA)&nbsp;
-![PHP](https://img.shields.io/badge/-PHP-1a1a1a?style=for-the-badge&logo=php&logoColor=A78BFA)&nbsp;
-![Java](https://img.shields.io/badge/-Java-1a1a1a?style=for-the-badge&logo=openjdk&logoColor=A78BFA)&nbsp;
-![C](https://img.shields.io/badge/-C-1a1a1a?style=for-the-badge&logo=c&logoColor=A78BFA)&nbsp;
+`BACK-END`<br/>
+![Node.js](https://img.shields.io/badge/-Node.js-EFE4CF?style=for-the-badge&logo=node.js&logoColor=1C1522)&nbsp;
+![Laravel](https://img.shields.io/badge/-Laravel-EFE4CF?style=for-the-badge&logo=laravel&logoColor=1C1522)&nbsp;
+![PHP](https://img.shields.io/badge/-PHP-EFE4CF?style=for-the-badge&logo=php&logoColor=1C1522)&nbsp;
+![Java](https://img.shields.io/badge/-Java-EFE4CF?style=for-the-badge&logo=openjdk&logoColor=1C1522)&nbsp;
+![C](https://img.shields.io/badge/-C-EFE4CF?style=for-the-badge&logo=c&logoColor=1C1522)&nbsp;
 
-#### **Data & AI**
-![Python](https://img.shields.io/badge/-Python-1a1a1a?style=for-the-badge&logo=python&logoColor=A78BFA)&nbsp;
-![Ollama](https://img.shields.io/badge/-Ollama-1a1a1a?style=for-the-badge&logo=ollama&logoColor=A78BFA)&nbsp;
+`DATA & AI`<br/>
+![Python](https://img.shields.io/badge/-Python-EFE4CF?style=for-the-badge&logo=python&logoColor=1C1522)&nbsp;
+![Ollama](https://img.shields.io/badge/-Ollama-EFE4CF?style=for-the-badge&logo=ollama&logoColor=1C1522)&nbsp;
 
-#### **Databases & Tools**
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-1a1a1a?style=for-the-badge&logo=postgresql&logoColor=A78BFA)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-1a1a1a?style=for-the-badge&logo=mysql&logoColor=A78BFA)&nbsp;
-![Docker](https://img.shields.io/badge/Docker-1a1a1a?style=for-the-badge&logo=docker&logoColor=A78BFA)&nbsp;
-![Git](https://img.shields.io/badge/-Git-1a1a1a?style=for-the-badge&logo=git&logoColor=A78BFA)&nbsp;
+`DATABASES & TOOLS`<br/>
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-EFE4CF?style=for-the-badge&logo=postgresql&logoColor=1C1522)&nbsp;
+![MySQL](https://img.shields.io/badge/-MySQL-EFE4CF?style=for-the-badge&logo=mysql&logoColor=1C1522)&nbsp;
+![Docker](https://img.shields.io/badge/-Docker-EFE4CF?style=for-the-badge&logo=docker&logoColor=1C1522)&nbsp;
+![Git](https://img.shields.io/badge/-Git-EFE4CF?style=for-the-badge&logo=git&logoColor=1C1522)&nbsp;
 
----
+<br/>
 
-### Let's Connect
+<a href="https://wesleymsqt.github.io/my-page/">
+  <img width="100%" src="./assets/portfolio-card.svg" alt="Now showing: the portfolio. Projects, scenes and experiments at wesleymsqt.github.io/my-page"/>
+</a>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-connect-dark.svg">
+  <img width="480" src="./assets/section-connect-light.svg" alt="03 · Let's Connect">
+</picture>
+
 <div align="center">
-<a href="mailto:wesleymsqt@alu.ufc.br"><img src="https://img.shields.io/badge/-Email-1a1a1a?style=for-the-badge&logo=gmail&logoColor=A78BFA"></a>&nbsp;<a href="https://www.linkedin.com/in/wesleymsqt"><img src="https://img.shields.io/badge/-LinkedIn-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=A78BFA"></a>&nbsp;<a href="https://wesleymsqt.github.io/portfolio"><img src="https://img.shields.io/badge/-Portfolio-1a1a1a?style=for-the-badge&logo=google-chrome&logoColor=A78BFA"></a>&nbsp;<a href="https://lattes.cnpq.br/4872224612084655"><img src="https://img.shields.io/badge/-Lattes-1a1a1a?style=for-the-badge&logo=googlescholar&logoColor=A78BFA"></a>&nbsp;
+<a href="mailto:wesleymsqt@alu.ufc.br"><img src="https://img.shields.io/badge/-Email-1C1522?style=for-the-badge&logo=gmail&logoColor=FFB36B"></a>&nbsp;<a href="https://www.linkedin.com/in/wesleymsqt"><img src="https://img.shields.io/badge/-LinkedIn-1C1522?style=for-the-badge&logo=linkedin&logoColor=FFB36B"></a>&nbsp;<a href="https://wesleymsqt.github.io/my-page/"><img src="https://img.shields.io/badge/-Portfolio-1C1522?style=for-the-badge&logo=google-chrome&logoColor=FFB36B"></a>&nbsp;<a href="https://lattes.cnpq.br/4872224612084655"><img src="https://img.shields.io/badge/-Lattes-1C1522?style=for-the-badge&logo=googlescholar&logoColor=FFB36B"></a>&nbsp;
 </div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2E1065&height=120&section=footer"/>
+<br/>
+
+<img width="100%" src="./assets/footer.svg" alt="> thanks for stopping by. see you on the next commit"/>
