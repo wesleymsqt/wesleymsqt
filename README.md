@@ -1,6 +1,6 @@
 <!-- ───────────────────────────── wesleymsqt · retro edition ───────────────────────────── -->
 
-<a href="https://wesleymsqt.github.io/my-page/">
+<a href="https://wesleymsqt.github.io/my-portfolio/">
   <img width="100%" src="./assets/header.svg" alt="Wesley Mesquita: code, pixels and a little nostalgia. A beige retro computer types: hello, I'm Wesley Mesquita; computer engineer @UFC; M.Sc. student in Data Science; full-stack developer."/>
 </a>
 
@@ -55,8 +55,8 @@ Computer Engineer from UFC, now pursuing a master's in Electrical and Computer E
 
 <br/>
 
-<a href="https://wesleymsqt.github.io/my-page/">
-  <img width="100%" src="./assets/portfolio-card.svg" alt="Now showing: the portfolio. Projects, scenes and experiments at wesleymsqt.github.io/my-page"/>
+<a href="https://wesleymsqt.github.io/my-portfolio/">
+  <img width="100%" src="./assets/portfolio-card.svg" alt="Now showing: the portfolio. Projects, scenes and experiments at wesleymsqt.github.io/my-portfolio"/>
 </a>
 
 <br/><br/>
@@ -67,7 +67,7 @@ Computer Engineer from UFC, now pursuing a master's in Electrical and Computer E
 </picture>
 
 <div align="center">
-<a href="mailto:wesleymsqt@alu.ufc.br"><img src="https://img.shields.io/badge/-Email-1C1522?style=for-the-badge&logo=gmail&logoColor=FFB36B"></a>&nbsp;<a href="https://www.linkedin.com/in/wesleymsqt"><img src="./assets/linkedin-badge.svg" alt="LinkedIn"></a>&nbsp;<a href="https://wesleymsqt.github.io/my-page/"><img src="https://img.shields.io/badge/-Portfolio-1C1522?style=for-the-badge&logo=google-chrome&logoColor=FFB36B"></a>&nbsp;<a href="https://lattes.cnpq.br/4872224612084655"><img src="https://img.shields.io/badge/-Lattes-1C1522?style=for-the-badge&logo=googlescholar&logoColor=FFB36B"></a>&nbsp;
+<a href="mailto:wesleymsqt@alu.ufc.br"><img src="https://img.shields.io/badge/-Email-1C1522?style=for-the-badge&logo=gmail&logoColor=FFB36B"></a>&nbsp;<a href="https://www.linkedin.com/in/wesleymsqt"><img src="./assets/linkedin-badge.svg" alt="LinkedIn"></a>&nbsp;<a href="https://wesleymsqt.github.io/my-portfolio/"><img src="https://img.shields.io/badge/-Portfolio-1C1522?style=for-the-badge&logo=google-chrome&logoColor=FFB36B"></a>&nbsp;<a href="https://lattes.cnpq.br/4872224612084655"><img src="https://img.shields.io/badge/-Lattes-1C1522?style=for-the-badge&logo=googlescholar&logoColor=FFB36B"></a>&nbsp;
 </div>
 
 <br/>

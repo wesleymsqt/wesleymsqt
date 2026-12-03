@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Visit the portfolio: wesleymsqt.github.io/my-page" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Visit the portfolio: wesleymsqt.github.io/my-portfolio" xmlns:c2pa="http://c2pa.org/manifest">
 <style>
   .e { font: 500 14px 'IBM Plex Mono', Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace; letter-spacing: .2em; fill: #6d5f4b; }
   .t { font: 400 46px Georgia, 'DM Serif Display', 'Times New Roman', serif; fill: #120d16; }
@@ -81,7 +81,7 @@
   <rect x="0" y="40" width="1200" height="140" fill="url(#paper)"/>
   <text x="56" y="80" class="e">NOW SHOWING — THE PORTFOLIO</text>
   <text x="52" y="134" class="t">Projects, scenes &amp; <tspan font-style="italic">experiments</tspan></text>
-  <text x="58" y="166" class="u" opacity=".7">wesleymsqt.github.io/my-page ↗</text>
+  <text x="58" y="166" class="u" opacity=".7">wesleymsqt.github.io/my-portfolio ↗</text>
   <g class="play">
     <circle cx="1040" cy="110" r="44" fill="#120d16"/>
     <path d="M1027 88 L1062 110 L1027 132 Z" fill="#efe4cf"/>
