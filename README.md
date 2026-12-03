@@ -11,13 +11,14 @@
   <img width="480" src="./assets/section-about-light.svg" alt="01 · About Me">
 </picture>
 
-Computer Engineer from UFC, now pursuing a master's in Electrical and Computer Engineering with research in **Data Science**. I build full-stack web platforms (Next.js, Laravel, REST APIs, Docker) and tools powered by **local LLMs**.
+I hold a degree in Computer Engineering from the Federal University of Ceara (UFC) and am currently pursuing a master's degree in Electrical and Computer Engineering. I develop full-stack web platforms and artificial intelligence solutions applied to research, process automation, and data analysis.
 
 ```console
 > whoami --now
-  ▸ building SARA: tools that automate systematic literature reviews
-    with local LLMs (Ollama) and local OCR
-  ▸ published in the Brazilian Journal of Computers in Education (RBIE, 2026)
+  ▸ developing tools that support systematic literature reviews
+    through local LLMs (Ollama), OCR, and local data processing
+  ▸ academic production in national and international scientific publications,
+    with a focus on Computing and Informatics in Education
 ```
 
 <br/>
